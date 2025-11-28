@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quantum Cook - The Science of Perfect Flavor</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <div class="logo-container">
+                    <svg class="molecule-logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Central atom -->
+                        <circle cx="50" cy="50" r="8" fill="#0D47A1" />
+                        <!-- Orbiting atoms -->
+                        <circle cx="30" cy="50" r="6" fill="#FF5252" />
+                        <circle cx="70" cy="50" r="6" fill="#FF5252" />
+                        <circle cx="50" cy="30" r="6" fill="#FF5252" />
+                        <circle cx="50" cy="70" r="6" fill="#FF5252" />
+                        <!-- Bonds -->
+                        <line x1="50" y1="50" x2="30" y2="50" stroke="#BDBDBD" stroke-width="2" />
+                        <line x1="50" y1="50" x2="70" y2="50" stroke="#BDBDBD" stroke-width="2" />
+                        <line x1="50" y1="50" x2="50" y2="30" stroke="#BDBDBD" stroke-width="2" />
+                        <line x1="50" y1="50" x2="50" y2="70" stroke="#BDBDBD" stroke-width="2" />
+                    </svg>
+                    <i class="bi bi-knife chef-knife"></i>
+                    <span class="brand-text">Quantum Cook</span>
+                </div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#demo">Demo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#technology">Technology</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="demo">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">The Science of Perfect Flavor</h1>
+                    <p class="hero-subtitle">Experience molecular gastronomy at home with AI-powered precision cooking
+                        that delivers restaurant-quality results every time.</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary btn-lg">Explore Technology</button>
+                        <button class="btn btn-outline-primary btn-lg">View Recipes</button>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="molecular-demo">
+                        <canvas id="molecularCanvas"></canvas>
+                        <div class="demo-controls">
+                            <div class="control-group">
+                                <label>Temperature: <span id="tempValue">75°C</span></label>
+                                <input type="range" id="tempControl" min="0" max="100" value="75" class="form-range">
+                            </div>
+                            <div class="control-group">
+                                <label>Pressure: <span id="pressureValue">1.2 atm</span></label>
+                                <input type="range" id="pressureControl" min="0.5" max="2.0" step="0.1" value="1.2"
+                                    class="form-range">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title text-center">Precision Engineering</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-thermometer-half"></i>
+                        </div>
+                        <h3>Precision Temperature Control</h3>
+                        <p>Maintain exact temperatures within ±0.1°C using advanced thermal sensors and AI-driven
+                            calibration. Perfect for sous vide, tempering, and delicate molecular reactions.</p>
+                        <div class="feature-spec">
+                            <span class="spec-label">Accuracy:</span>
+                            <span class="spec-value">±0.1°C</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-droplet-half"></i>
+                        </div>
+                        <h3>Automated Emulsification</h3>
+                        <p>Create perfect emulsions with precise pressure and rotation control. Achieve
+                            restaurant-quality foams, gels, and suspensions with molecular gastronomy techniques.</p>
+                        <div class="feature-spec">
+                            <span class="spec-label">Emulsion Stability:</span>
+                            <span class="spec-value">99.8%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="bi bi-cpu"></i>
+                        </div>
+                        <h3>Recipe Algorithm Optimization</h3>
+                        <p>AI-powered recipe analysis optimizes cooking parameters in real-time. Learn from thousands of
+                            molecular gastronomy recipes to perfect every dish.</p>
+                        <div class="feature-spec">
+                            <span class="spec-label">Recipe Database:</span>
+                            <span class="spec-value">10,000+</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="tech-visualization">
+                        <div class="reaction-container">
+                            <div class="molecule" id="molecule1">
+                                <div class="atom central"></div>
+                                <div class="atom orbit orbit-1"></div>
+                                <div class="atom orbit orbit-2"></div>
+                                <div class="atom orbit orbit-3"></div>
+                            </div>
+                            <div class="reaction-arrow">→</div>
+                            <div class="molecule" id="molecule2">
+                                <div class="atom central"></div>
+                                <div class="atom orbit orbit-1"></div>
+                                <div class="atom orbit orbit-2"></div>
+                            </div>
+                            <li><i class="bi bi-check-circle"></i> Precision timing for molecular transformations</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+    <!-- Recipe Visualizer Section -->
+    <section class="recipe-visualizer">
+        <div class="container">
+            <h2 class="section-title text-center">Interactive Recipe Visualizer</h2>
+            <div class="visualizer-container">
+                <div class="recipe-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h4>Initial State</h4>
+                            <p>Raw ingredients at room temperature</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h4>Heating Phase</h4>
+                            <p>Temperature rise triggers molecular activity</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h4>Reaction</h4>
+                            <p>Chemical bonds break and reform</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h4>Optimization</h4>
+                            <p>AI adjusts parameters for perfection</p>
+                        </div>
+                    </div>
+                    <div class="step" data-step="5">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h4>Completion</h4>
+                            <p>Perfect molecular structure achieved</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="visualization-area">
+                    <canvas id="recipeCanvas"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Quantum Cook. All rights reserved. | Theme by <a href="https://rivertheme.com/" target="_blank" rel="noopener noreferrer" class="footer-link">River Theme</a></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
